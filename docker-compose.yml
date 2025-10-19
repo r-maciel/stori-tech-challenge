@@ -1,0 +1,12 @@
+version: '3.8'
+
+name: stori-api
+services:
+  fastapi:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+    command: sleep infinity
+    restart: unless-stopped
